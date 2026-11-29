@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in – Doable</title>
+  <meta name="theme-color" content="#0277bd">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/storage.js"></script>
+  <script src="js/theme.js"></script>
+</head>
+<body data-page="login">
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="36" height="36"> Doable</a>
+    <button class="icon-btn" type="button" data-theme-toggle></button>
+  </header>
+
+  <main class="auth-main">
+    <section class="card auth-card">
+      <h1>Welcome back</h1>
+      <p class="muted">Log in to see your tasks.</p>
+
+      <p class="notice" role="note">
+        <strong>Demo only.</strong> This app stores accounts in your browser's localStorage
+        and is not secure. Never enter a real or reused password.
+      </p>
+
+      <form id="login-form" novalidate>
+        <p class="form-error" role="alert" hidden></p>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" type="email" autocomplete="email" required>
+          <p class="field-error" id="email-error" role="alert"></p>
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <input id="password" type="password" autocomplete="current-password" required>
+          <p class="field-error" id="password-error" role="alert"></p>
+        </div>
+
+        <label class="check"><input type="checkbox" id="remember"> Remember me</label>
+
+        <button class="btn btn-primary btn-block" type="submit">Log in</button>
+      </form>
+
+      <p class="auth-switch">New here? <a href="signup.html">Create an account</a></p>
+    </section>
+  </main>
+
+  <script src="js/ui.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
